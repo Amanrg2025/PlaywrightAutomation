@@ -56,7 +56,7 @@ test.describe('SauceDemo About Page Tests', () => {
 
     });
 
-    test('TC04 - Verify About Page Title', async ({ page }) => {
+    test('TC04 - Verifyy About Page Title', async ({ page }) => {
 
         await inventoryPage.openMenu();
 
