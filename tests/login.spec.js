@@ -18,7 +18,7 @@ test.describe('SauceDemo POM Automation', () => {
 
     });
 
-    test('Verify Login Successfully', async ({ page }) => {
+    test('Verify Loginnn Successfully', async ({ page }) => {
 
         await loginPage.login(
             'standard_user',
